@@ -6,7 +6,7 @@
   <img src="https://cdn.simpleicons.org/podman/892CA0" alt="Podman" height="90" />
 </p>
 
-<h1 align="center">Laravel + FrankenPHP + Podman/Docker Starter</h1>
+<h1 align="center">Setup Laravel + FrankenPHP + Podman/Docker</h1>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel" />
@@ -53,7 +53,6 @@ This repository is a set of deployment files, not a complete Laravel application
 │       ├── Dockerfile        # FrankenPHP + Composer image (multi-stage)
 │       └── php.ini           # PHP & OPcache customization (production)
 ├── scripts/
-│   ├── dev.sh                # Local development script (Vite + Octane)
 │   └── deploy.sh                # Build & deploy script using Podman
 ├── docker-compose.yaml       # Alternative deployment with Docker Compose
 └── README.md
@@ -102,17 +101,7 @@ If Octane is already installed, do not repeat `composer require`; run the Octane
 
 ## Usage
 
-### Option A: Local Development
-
-Runs Vite (hot reload) and Octane with FrankenPHP worker mode on port **8000**.
-
-```bash
-./scripts/dev.sh
-```
-
-The script starts Vite and Laravel Octane with FrankenPHP on port **8000**. Keep the script running while developing; stop it with `Ctrl+C`.
-
-### Option B: Production with Podman
+### Production with Podman
 
 Run the vendor's dependency installation:
 ```bash

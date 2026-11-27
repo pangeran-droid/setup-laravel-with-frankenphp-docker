@@ -17,7 +17,7 @@
 }
 
 :8000 {
-    root * /app/public
+    root * ./public
     encode zstd gzip
 
     header {

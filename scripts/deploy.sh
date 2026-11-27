@@ -26,9 +26,4 @@ podman run -d \
   -v caddy_config:/config \
   your-app-image:latest
 
-echo "[*] Starting Cloudflare Tunnel..."
-pkill -f "cloudflared.*eyxxxxx" 2>/dev/null || true
-
-nohup cloudflared tunnel run --token eyxxxxx > /dev/null 2>&1 &
-
-echo "[✓] Deployment finished and Tunnel is running!"
+echo "[✓] Deployment finished!"
